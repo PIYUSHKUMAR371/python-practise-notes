@@ -88,7 +88,7 @@ pip install PyQt5 requests
 
 [ ] Build a full-scale Desktop Application
 
-Made with 💙 by PIYUSHKUMAR371
+Made with 💙 by  PIYUSHKUMAR371
 
 "The best way to predict the future is to code it." 💻✨
 
